@@ -1,3 +1,7 @@
+# 0. Repositório do projeto
+
+O projeto com o código, os resultados, os dados, e as **instruções de execução** estão no repositório do GitHub a seguir: [https://github.com/rafael-dosso/bank-marketing-supervised-learning](https://github.com/rafael-dosso/bank-marketing-supervised-learning)
+
 # 1. Contextualização do Problema, Checagem e Sanidade dos Dados
 
 ## 1.1 Contexto e formulação do problema
