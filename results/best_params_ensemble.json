@@ -1,0 +1,29 @@
+{
+  "random_forest": {
+    "params": {
+      "n_estimators": 300,
+      "min_samples_leaf": 5,
+      "max_features": 0.3,
+      "max_depth": 20
+    },
+    "cv_pr_auc": 0.4331441670256747
+  },
+  "gbm": {
+    "params": {
+      "learning_rate": 0.01,
+      "num_leaves": 31,
+      "min_child_samples": 50,
+      "subsample": 0.6,
+      "colsample_bytree": 0.5,
+      "n_estimators": 502
+    },
+    "cv_pr_auc": 0.43423274151516605,
+    "best_iter_per_fold": [
+      896,
+      431,
+      683,
+      269,
+      456
+    ]
+  }
+}

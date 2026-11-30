@@ -1,0 +1,26 @@
+N = 45,211 instâncias, d = 16 atributos (7 numéricos, 9 categóricos)
+Alvo: 0.1170 positivos (5,289) vs 0.8830 negativos
+
+Valores faltantes por coluna (após tratamento de pdays):
+  pdays             36954 (81.7%)
+
+Ocorrências de 'unknown' (mantidas como categoria):
+  job                 288 (0.6%)
+  education          1857 (4.1%)
+  contact           13020 (28.8%)
+  poutcome          36959 (81.7%)
+
+Resumo numérico:
+                  count     mean      std     min    25%    50%     75%       max
+age             45211.0    40.94    10.62    18.0   33.0   39.0    48.0      95.0
+balance         45211.0  1362.27  3044.77 -8019.0   72.0  448.0  1428.0  102127.0
+day             45211.0    15.81     8.32     1.0    8.0   16.0    21.0      31.0
+campaign        45211.0     2.76     3.10     1.0    1.0    2.0     3.0      63.0
+pdays            8257.0   224.58   115.34     1.0  133.0  194.0   327.0     871.0
+previous        45211.0     0.58     2.30     0.0    0.0    0.0     0.0     275.0
+prev_contacted  45211.0     0.18     0.39     0.0    0.0    0.0     0.0       1.0
+
+Anomalias óbvias:
+  balance < 0: 3,766 clientes (saldo negativo é plausível: cheque especial)
+  campaign > 20: 244 (cauda longa; considerar robustez)
+  linhas duplicadas: 16

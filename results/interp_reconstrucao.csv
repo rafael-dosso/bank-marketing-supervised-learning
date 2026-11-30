@@ -1,0 +1,3 @@
+modelo,pr_auc_val_reconstruido,pr_auc_val_salvo,dif_abs,max_dif_proba
+gbm,0.4727281000280917,0.4727281000280917,0.0,0.0
+random_forest,0.47015970922439543,0.47015970922439543,0.0,1.1102230246251565e-16
